@@ -7,7 +7,7 @@ Copyright 2017 - 2018
   ファイル管理クラス FileContainer
 ------------------------------------------------ */
 
-import FileData, { FileDataRaw } from './FileData';
+import FileData, { type FileDataRaw } from './FileData';
 import { EventEmitter } from 'events';
 
 /** コンテナ全体のデータ構造を表すインターフェース */
