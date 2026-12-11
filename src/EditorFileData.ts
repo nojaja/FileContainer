@@ -7,7 +7,7 @@ Copyright 2017 - 2018
   monacoEditorと連携した場合の、ファイル管理クラス EditorFileData
 ------------------------------------------------*/
 
-import FileData, { FileDataRaw } from './FileData';
+import FileData, { type FileDataRaw } from './FileData';
 
 /** エディタデータの構造を表すインターフェース */
 export interface EditorDataObj {
