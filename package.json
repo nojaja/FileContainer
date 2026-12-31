@@ -1,6 +1,6 @@
 {
     "name": "@nojaja/filecontainer",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "type": "commonjs",
     "description": "File container and management utility class for JavaScript applications",
     "keywords": [
@@ -70,7 +70,7 @@
         "@nojaja/filecontainer": "file:"
     },
     "overrides": {
-        "glob": "^14.0.6",
+        "glob": "^15.0.20",
         "minimatch": "^11.0.31",
         "typedoc": {
             "minimatch": "^10.2.5"
